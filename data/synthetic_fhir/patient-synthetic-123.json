@@ -1,0 +1,9 @@
+{
+  "resourceType": "Patient",
+  "id": "synthetic-123",
+  "identifier": [{"system": "https://synthetic.example/mrn", "value": "SYNTH-000123"}],
+  "name": [{"family": "Synthetic", "given": ["Jordan"]}],
+  "gender": "female",
+  "birthDate": "1980-01-15",
+  "synthetic": true
+}

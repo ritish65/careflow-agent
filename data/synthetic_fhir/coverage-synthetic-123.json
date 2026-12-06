@@ -1,0 +1,10 @@
+{
+  "resourceType": "Coverage",
+  "id": "coverage-synthetic-123",
+  "beneficiary": {"reference": "Patient/synthetic-123"},
+  "status": "active",
+  "payor": [{"display": "Synthetic Payer A", "identifier": "SYNTH-PAYER-A"}],
+  "subscriberId": "SYNTH-MBR-1001",
+  "period": {"start": "2025-01-01", "end": "2027-12-31"},
+  "synthetic": true
+}

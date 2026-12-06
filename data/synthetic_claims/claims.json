@@ -1,0 +1,36 @@
+[
+  {
+    "claim_number": "SYNTH-CLM-1001",
+    "patient_ref": "Patient/synthetic-123",
+    "payer_id": "SYNTH-PAYER-A",
+    "procedure_code": "70551",
+    "diagnosis_codes": ["R51.9"],
+    "denial_code": "CO-50",
+    "denial_reason": "Medical necessity documentation missing or incomplete",
+    "amount_cents": 72000,
+    "status": "denied",
+    "documentation": {
+      "clinical_notes_present": true,
+      "ordering_provider": "Dr. Synthetic Example",
+      "last_evaluation_date": "2026-11-20",
+      "notes_summary": "Synthetic encounter documents persistent headaches and provider-ordered MRI brain without contrast."
+    }
+  },
+  {
+    "claim_number": "SYNTH-CLM-1002",
+    "patient_ref": "Patient/synthetic-123",
+    "payer_id": "SYNTH-PAYER-A",
+    "procedure_code": "70551",
+    "diagnosis_codes": ["R51.9"],
+    "denial_code": "CO-16",
+    "denial_reason": "Claim lacks information needed for adjudication",
+    "amount_cents": 72000,
+    "status": "denied",
+    "documentation": {
+      "clinical_notes_present": false,
+      "ordering_provider": "Dr. Synthetic Example",
+      "last_evaluation_date": null,
+      "notes_summary": "Synthetic claim is missing the evaluating encounter note."
+    }
+  }
+]

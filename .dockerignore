@@ -1,0 +1,17 @@
+.git
+.venv
+node_modules
+apps/web/node_modules
+apps/web/dist
+var
+.pytest_cache
+.ruff_cache
+.mypy_cache
+docs
+*.md
+!README.md
+.env
+.env.*
+!.env.example
+ruff-report.txt
+mypy-report.txt

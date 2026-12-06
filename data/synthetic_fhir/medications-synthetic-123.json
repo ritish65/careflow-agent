@@ -1,0 +1,11 @@
+[
+  {
+    "resourceType": "MedicationRequest",
+    "id": "medreq-lisinopril-synthetic",
+    "status": "active",
+    "subject": {"reference": "Patient/synthetic-123"},
+    "medicationCodeableConcept": {"text": "Lisinopril 10 mg daily (synthetic)"},
+    "authoredOn": "2025-04-12",
+    "synthetic": true
+  }
+]

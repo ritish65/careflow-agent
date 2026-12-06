@@ -1,0 +1,8 @@
+SYNTHETIC PRIOR AUTHORIZATION FORM - NOT REAL PHI
+Patient Reference: Patient/synthetic-123
+Member ID: SYNTH-MBR-1001
+Procedure Code: 70551
+Diagnosis Code: R51.9
+Ordering Provider: Dr. Synthetic Example
+Service Description: MRI brain without contrast
+Clinical Notes: Persistent headaches documented at synthetic evaluation on 2026-11-20. Provider ordered MRI brain without contrast after review of symptoms.

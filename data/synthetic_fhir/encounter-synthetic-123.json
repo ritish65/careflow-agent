@@ -1,0 +1,10 @@
+{
+  "resourceType": "Encounter",
+  "id": "encounter-synthetic-123",
+  "status": "finished",
+  "subject": {"reference": "Patient/synthetic-123"},
+  "period": {"start": "2026-11-20T09:00:00Z", "end": "2026-11-20T10:00:00Z"},
+  "reasonCode": [{"text": "Persistent headaches requiring diagnostic imaging evaluation"}],
+  "serviceProvider": {"display": "Synthetic Care Clinic"},
+  "synthetic": true
+}

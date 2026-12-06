@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# App data / secrets
+.env
+.env.*
+!.env.example
+var/
+*.db
+*.sqlite
+*.sqlite3
+
+# Node
+node_modules/
+dist/
+apps/web/dist/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build / infra
+*.tfstate
+*.tfstate.*
+.terraform/
+# TypeScript incremental build state
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+
+# Local logs
+*.log
+# Python packaging metadata
+*.egg-info/

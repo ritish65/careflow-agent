@@ -1,0 +1,32 @@
+[
+  {
+    "payer_id": "SYNTH-PAYER-A",
+    "policy_key": "PA-MRI-70551",
+    "title": "Synthetic prior authorization policy: MRI brain without contrast",
+    "section": "Medical necessity criteria",
+    "procedure_codes": ["70551"],
+    "effective_date": "2026-01-01",
+    "content": "SYNTHETIC POLICY - NOT A REAL PAYER POLICY. MRI brain without contrast (CPT 70551) requires an active ordering provider order, a relevant diagnosis or symptom, clinical documentation from the most recent evaluation, and documentation that conservative management or contraindication to conservative management is present when clinically appropriate. Urgent/emergent care follows separate operational procedures. All patient examples are synthetic.",
+    "requirements": [
+      {"requirement_id": "REQ-ORDER", "description": "Active ordering provider order for CPT 70551", "evidence_types": ["input", "fhir_order"]},
+      {"requirement_id": "REQ-DX", "description": "Relevant symptom or diagnosis code supporting medical necessity", "evidence_types": ["fhir_condition", "input"]},
+      {"requirement_id": "REQ-NOTES", "description": "Recent clinical documentation from the evaluating encounter", "evidence_types": ["clinical_notes", "document"]},
+      {"requirement_id": "REQ-COVERAGE", "description": "Active coverage with Synthetic Payer A on planned service date", "evidence_types": ["coverage"]}
+    ]
+  },
+  {
+    "payer_id": "SYNTH-PAYER-A",
+    "policy_key": "DENIAL-CO-50",
+    "title": "Synthetic denial-management policy: medical necessity documentation",
+    "section": "CO-50 missing medical necessity documentation",
+    "procedure_codes": ["70551"],
+    "effective_date": "2026-01-01",
+    "content": "SYNTHETIC POLICY - NOT A REAL PAYER POLICY. For denial code CO-50, a correction or appeal packet should include the denied claim details, procedure and diagnosis codes, ordering provider documentation, relevant clinical notes, and a concise medical-necessity explanation tied to the policy criteria. Missing or inconsistent documentation should be corrected before appeal submission.",
+    "requirements": [
+      {"requirement_id": "REQ-CLAIM", "description": "Claim number, procedure code, diagnosis codes, and denied amount", "evidence_types": ["claim"]},
+      {"requirement_id": "REQ-DENIAL", "description": "Normalized denial code and denial reason", "evidence_types": ["remittance"]},
+      {"requirement_id": "REQ-MEDNECESSITY", "description": "Clinical documentation supporting medical necessity", "evidence_types": ["clinical_notes", "fhir_condition"]},
+      {"requirement_id": "REQ-CITATIONS", "description": "Policy citations linked to each appeal assertion", "evidence_types": ["policy"]}
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "name": "careflow-agent-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev:api": ".venv/Scripts/python.exe -m uvicorn app.main:app --app-dir apps/api --reload --port 8000",
+    "dev:web": "npm --prefix apps/web run dev",
+    "build:web": "npm --prefix apps/web run build",
+    "test:api": ".venv/Scripts/python.exe -m pytest",
+    "lint:api": ".venv/Scripts/python.exe -m ruff check apps/api tests",
+    "typecheck:api": ".venv/Scripts/python.exe -m mypy apps/api/app"
+  }
+}
