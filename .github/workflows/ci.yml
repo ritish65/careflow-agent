@@ -32,7 +32,7 @@ jobs:
       - name: Dependency audit
         run: |
           pip install pip-audit
-          pip-audit --strict
+          pip-audit --strict --requirement requirements.txt
 
   web:
     runs-on: ubuntu-latest
